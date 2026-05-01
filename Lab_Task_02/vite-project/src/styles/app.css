@@ -1,0 +1,22 @@
+.input {
+  padding: 10px;
+  margin: 10px;
+  width: 250px;
+}
+
+.sort button {
+  margin: 5px;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.fav {
+  margin: 10px;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.fav.active {
+  background: red;
+  color: white;
+}
